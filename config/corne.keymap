@@ -12,8 +12,6 @@
 
 
 / {
-    chosen { zmk,physical-layout = &gggw_crosses_42_layout; };
-
     behaviors {
         hml: homerow_mods_left {
             compatible = "zmk,behavior-hold-tap";
