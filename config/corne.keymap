@@ -90,8 +90,8 @@
             key-positions = <14 15 16>;
         };
 
-        Qwertz {
-            bindings = <&to 1>;
+        sticky_fn {
+            bindings = <&sl 5>;
             key-positions = <2 4 3>;
         };
 
@@ -108,7 +108,7 @@
 
         Fn {
             bindings = <&mo 5>;
-            key-positions = <38 39>;
+            key-positions = <38 29 37>;
         };
 
         Mo_Config {
@@ -247,8 +247,7 @@
 
         gaming_layout {
             bindings = <&to 1>;
-            key-positions = <13 14 15>;
-            layers = <2 3 4 5>;
+            key-positions = <14 15 13>;
         };
 
         enter {
